@@ -1,5 +1,3 @@
-## Lab Summary
-
 ## Firewall Workstation
 I started with setting up the firewall workstation. In the workstation settings, I added another network adapter so the first one went to WAN and the second one went to LAN. In the firewall, I configured both LAN and WAN interfaces and made sure connectivity was up by pinging google.com
 
