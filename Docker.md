@@ -18,8 +18,12 @@ Then I installed Docker on docker01 with the following commands: <br>
 **apt-cache policy docker-ce** <br>
 *Just checks if the installation will be from the Docker repository instead of the Ubuntu one*
 
-**sudo apt install docker-ce**
+**sudo apt install docker-ce** <br>
 *installs Docker*
+****
+"**systemctl status docker**" to check if it is running <br>
+
+"**sudo docker version**" to check the version of docker <br>
 
 ****
 
