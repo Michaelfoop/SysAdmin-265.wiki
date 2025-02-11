@@ -26,7 +26,12 @@ Then I installed Docker on docker01 with the following commands: <br>
 "**sudo docker version**" to check the version of docker <br>
 
  <br>
-tttt
+"**sudo docker run hello-world**" for deliverable 4 <br>
+
+"**docker-compose --version**" for deliverable 5 <br>
+
+"**sudo docker run --rm archlinux:latest /bin/echo "HELLO SYS265 SNOWY DAYS**" for deliverable 6 <br>
+
 ****
 
 |Commands||
