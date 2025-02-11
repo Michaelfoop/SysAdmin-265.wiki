@@ -9,7 +9,7 @@ Then I installed Docker on docker01 with the following commands:
 **sudo apt install apt-transport-https ca-certificates curl software-properties-common**
 *Installs a few prerequisite packages that let "apt" use packages over HTTPS*
 
-**curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -**
+**curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -** <br>
 *Adds the GPG key for the official Docker repository to your system*
 
 **sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"**
