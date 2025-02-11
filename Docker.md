@@ -31,7 +31,11 @@ Then I installed Docker on docker01 with the following commands: <br>
 "**docker-compose --version**" for deliverable 5 <br>
 
 "**sudo docker run --rm archlinux:latest /bin/echo "HELLO SYS265 SNOWY DAYS**" for deliverable 6 <br>
-
+<br>
+Deliverable 7 Commands:<br>
+1: **cat /etc/lsb-release**<br>
+2: **echo "Current Kernal is: $(uname -a)"**<br>
+3: **sudo docker run -it archlinux /bin/uname -a**<br>
 ****
 
 |Commands||
