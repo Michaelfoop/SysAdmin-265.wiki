@@ -4,7 +4,7 @@
 First I set up the network configurations in */etc/netplan/00-installer-config.yaml* and also set up the hostname. Then I set up the DNS records in server manager in AD01 through MGMT
 
 I also set up the **michael** user and gave it sudo privileges
-
+****
 Then I installed Docker on docker01 with the following commands: <br>
 **sudo apt install apt-transport-https ca-certificates curl software-properties-common** <br>
 *Installs a few prerequisite packages that let "apt" use packages over HTTPS*
