@@ -49,9 +49,11 @@ Then I navigated to *hostname*:*port* through the web browser on chrome (*docker
 Stop the testapp afterwards<br>
 ****
 **Deliverable 10 Requirements:**<br>
-Create a wordpress directory with *mkdir*<br>
+Create a wordpress directory with *mkdir* and switch to it using *cd*<br>
 
+Create a compose file called *docker-compose.yml* with nano<br>
 
+Copy all the compose.yaml code from the github link https://github.com/docker/awesome-compose/tree/master/wordpress-mysql
 ****
 
 |Commands||
