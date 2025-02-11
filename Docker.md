@@ -36,6 +36,23 @@ Deliverable 7 Commands:<br>
 1: **cat /etc/lsb-release**<br>
 2: **echo "Current Kernal is: $(uname -a)"**<br>
 3: **sudo docker run -it archlinux /bin/uname -a**<br>
+
+<br>
+
+**docker run -d -P docker/getting-started** to pull a nunch of stuff from *docker/getting-started*<br>
+
+**docker ps** will show the port we need to connect to through a web browser (32768 in my case)<br>
+
+Then I navigated to *hostname*:*port* through the web browser on chrome (*docker01-michael:32768* in my case) <br>
+
+**If it doesn't connect, maybe try installing firewall and adding the port to firewall-cmd, and then reloading firewall-cmd**<br>
+
+Stop the testapp afterwards<br>
+****
+**Deliverable 10 Requirements:**<br>
+Create a wordpress directory with *mkdir*<br>
+
+
 ****
 
 |Commands||
