@@ -1,6 +1,6 @@
 ## Summary
- This lab is about setting up Docker01
-
+**This lab is about setting up Docker01**
+****
 First I set up the network configurations in */etc/netplan/00-installer-config.yaml* and also set up the hostname. Then I set up the DNS records in server manager in AD01 through MGMT
 
 I also set up the **michael** user and gave it sudo privileges
