@@ -13,6 +13,7 @@ Then I installed Docker on docker01 with the following commands:
 *Adds the GPG key for the official Docker repository to your system*
 
 **sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"**
+
 *Adds the Docker repository to APT sources*
 
 **apt-cache policy docker-ce**
