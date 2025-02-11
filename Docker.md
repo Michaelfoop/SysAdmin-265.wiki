@@ -65,8 +65,3 @@ Run the command **docker-compuse up -d** to get it started<br>
 Fill out all the information how you please<br>
 
 Screenshot dashboard part I think
-****
-
-|Commands||
-|-|-|
-|||
