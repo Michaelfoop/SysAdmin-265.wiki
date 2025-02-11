@@ -54,6 +54,17 @@ Create a wordpress directory with *mkdir* and switch to it using *cd*<br>
 Create a compose file called *docker-compose.yml* with nano<br>
 
 Copy all the compose.yaml code from the github link https://github.com/docker/awesome-compose/tree/master/wordpress-mysql
+<br>
+
+Post that code into the docker-compose.yml file<br>
+
+Run the command **docker-compuse up -d** to get it started<br>
+
+**docker ps** to get the docker website thing back up<br>
+
+Fill out all the information how you please<br>
+
+Screenshot dashboard part I think
 ****
 
 |Commands||
