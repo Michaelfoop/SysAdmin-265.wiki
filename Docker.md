@@ -5,18 +5,17 @@ First I set up the network configurations in */etc/netplan/00-installer-config.y
 
 I also set up the **michael** user and gave it sudo privileges
 
-Then I installed Docker on docker01 with the following commands:
-**sudo apt install apt-transport-https ca-certificates curl software-properties-common**
+Then I installed Docker on docker01 with the following commands: <br>
+**sudo apt install apt-transport-https ca-certificates curl software-properties-common** <br>
 *Installs a few prerequisite packages that let "apt" use packages over HTTPS*
 
 **curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -** <br>
 *Adds the GPG key for the official Docker repository to your system*
 
-**sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"**
-
+**sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"** <br>
 *Adds the Docker repository to APT sources*
 
-**apt-cache policy docker-ce**
+**apt-cache policy docker-ce** <br>
 *Just checks if the installation will be from the Docker repository instead of the Ubuntu one*
 
 **sudo apt install docker-ce**
