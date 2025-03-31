@@ -1,2 +1,2 @@
 Welcome to the SysAdmin-265 wiki
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.redbubble.com%2Fi%2Fsticker%2FWapple-by-tttatia%2F137199127.EJUG5&psig=AOvVaw2qrJBeq0tfAy9qPyLlLUHn&ust=1743544369978000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCODzxYintYwDFQAAAAAdAAAAABAQ)
+![man](https://www.google.com/search?sca_esv=c4730c0d5f6ba8e9&rlz=1C1GCER_enUS1156US1156&q=wapple&udm=2&fbs=ABzOT_CWdhQLP1FcmU5B0fn3xuWpA-dk4wpBWOGsoR7DG5zJBjLjqIC1CYKD9D-DQAQS3Z598VAVBnbpHrmLO7c8q4i29MHIoj62rC0KLNSn9Sz5z03PTx4g81SUiksluWRCqJrDKhix3RDrDdsZ06Tk0NlWBYB6pVLLp-xsprAU4Lv6Rg8bRcCwDbSfm8uRRy2QRQWufrl-SXIloiRXs619jOTapdnDOQ&sa=X&ved=2ahUKEwir0teGp7WMAxWbD1kFHdu8In8QtKgLegQIJxAB&biw=1278&bih=892#vhid=zeBbehQi5AhnsM&vssid=mosaic)
