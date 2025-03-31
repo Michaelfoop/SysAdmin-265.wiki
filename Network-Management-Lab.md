@@ -18,4 +18,4 @@ After that, I completed all the deliverables
 ****
 |Commands||
 |-|-|
-|||
+|snmpwalk|Used to retrieve information from SNMP-enabled devices|
